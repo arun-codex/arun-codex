@@ -13,28 +13,28 @@
       <h3>🎯 Focus Areas</h3>
       <p>🛡️ Cybersecurity<br/>🐧 Linux &amp; Networking<br/>📊 SOC / Blue Team<br/>🌐 Web Development</p>
       <h3>⚡ Current Goal</h3>
-      <p>Build practical skills for an entry-level cybersecurity / IT internship.</p>
-      <p><a href="https://github.com/arun-codex/cybersecurity-learning">🧪 Learning Lab</a><br/><a href="https://arunx.xyz">🌐 Portfolio</a><br/><a href="https://github.com/arun-codex?tab=repositories">📂 All Projects</a></p>
+      <p>Find a SOC analyst or cybersecurity internship where I can help investigate alerts.</p>
+      <p><a href="https://github.com/arun-codex/Cybersecurity-Journey">🧪 Learning Lab</a><br/><a href="https://www.arunx.xyz">🌐 Portfolio</a><br/><a href="https://github.com/arun-codex?tab=repositories">📂 All Projects</a></p>
     </td>
     <td width="70%" valign="top">
       <h2>🧑‍💻 About Me</h2>
-      <p>I'm Arun Kumar, a BCA student at Parul University in Gujarat, India, building a practical foundation in cybersecurity and software development.</p>
-      <p>I learn by doing: working through Linux labs, networking exercises, security-focused experiments, and projects that turn concepts into something testable. Alongside cybersecurity, I build with modern web technologies and explore how to develop software more securely.</p>
+      <p>I'm Arun Kumar, a BCA student at Parul University in Gujarat, India. I study defensive security and build web applications.</p>
+      <p>I use Linux logs and packet captures to answer questions like “Did anyone log in after those failed SSH attempts?” I document my findings in <a href="https://github.com/arun-codex/Cybersecurity-Journey">Cybersecurity Journey</a>. I also build <a href="https://github.com/arun-codex/CyberTube">CyberTube</a>, a platform for learning cybersecurity through guided courses and labs.</p>
       <pre><code>username   : @arun-codex
 education  : BCA @ Parul University
 interests  : Cybersecurity · Linux · Networking · Web Development
-currently  : Hands-on labs · Practical projects · Secure development
-goal       : Cybersecurity / IT internship
+currently  : Linux log analysis · Packet analysis · CyberTube
+goal       : SOC analyst or cybersecurity internship
 motto      : "Build. Break. Secure. Repeat."</code></pre>
       <blockquote>🛡️ My focus is on building real skills through consistent practice, documenting what I learn, and shipping projects that demonstrate how I think and solve problems.</blockquote>
       <h2>🔥 Right Now</h2>
       <ul>
         <li>🐧 <strong>Linux &amp; Networking:</strong> Practicing shell commands, permissions, sockets, and core networking concepts</li>
-        <li>🔐 <strong>Cybersecurity:</strong> Working through structured labs and documenting each exercise in my learning repository</li>
-        <li>🧪 <strong>Hands-on Practice:</strong> Testing commands, reviewing outputs, and writing clear notes on what I learn</li>
-        <li>🌐 <strong>Development:</strong> Building and improving projects with TypeScript, React, and Next.js</li>
+        <li>🔐 <strong>Cybersecurity:</strong> Reviewing <a href="https://github.com/arun-codex/Cybersecurity-Journey/blob/main/Lab/2026-12-12-Linux-Auth-Log-Brute-Force-Triage.md">SSH login attempts and sudo activity</a> in Linux authentication logs</li>
+        <li>🧪 <strong>Hands-on Practice:</strong> Analyzing <a href="https://github.com/arun-codex/Cybersecurity-Journey/blob/main/Networking/Day-06-Networking-Labs-and-Ports.md">ARP and DHCP packet captures</a> to understand how devices join a network</li>
+        <li>🌐 <strong>Development:</strong> Building CyberTube with Next.js and Supabase</li>
         <li>📚 <strong>Learning in Public:</strong> Tracking progress and turning study sessions into practical, reviewable work</li>
-        <li>🎯 <strong>Next Goal:</strong> Build a strong foundation for an entry-level cybersecurity / IT internship</li>
+        <li>🎯 <strong>Next Goal:</strong> Practice investigating Windows events and writing short incident reports</li>
       </ul>
     </td>
   </tr>
@@ -75,7 +75,7 @@ motto      : "Build. Break. Secure. Repeat."</code></pre>
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/arun-codex/cybersecurity-learning"><img src="https://img.shields.io/badge/🛡️-Cybersecurity%20Labs-8b5cf6?style=for-the-badge" alt="Cybersecurity Labs"/></a>
+  <a href="https://github.com/arun-codex/Cybersecurity-Journey"><img src="https://img.shields.io/badge/🛡️-Cybersecurity%20Labs-8b5cf6?style=for-the-badge" alt="Cybersecurity Labs"/></a>
   <a href="https://github.com/arun-codex/Weather"><img src="https://img.shields.io/badge/🌦️-Weather%20Dashboard-0ea5e9?style=for-the-badge" alt="Weather Dashboard"/></a>
   <a href="https://github.com/arun-codex/c-learning-project"><img src="https://img.shields.io/badge/💻-C%20Learning-64748b?style=for-the-badge" alt="C Learning Project"/></a>
 </p>
@@ -83,10 +83,10 @@ motto      : "Build. Break. Secure. Repeat."</code></pre>
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ Cybersecurity Learning Lab</h3>
-      <p>Hands-on networking and Linux practice, Wireshark packet analysis, Nmap exercises, SOC / Blue Team fundamentals, and an offline SSH log-triage tool using sanitized sample logs.</p>
-      <p><strong>Stack:</strong> Linux · Networking · Python · Wireshark · Nmap</p>
-      <a href="https://github.com/arun-codex/cybersecurity-learning">View repository →</a>
+      <h3>🛡️ Cybersecurity Journey</h3>
+      <p>My SOC learning journal includes networking labs, ARP and DHCP packet captures, and notes on investigating failed SSH logins and sudo activity.</p>
+      <p><strong>Stack:</strong> Linux · Bash · Networking · Wireshark</p>
+      <a href="https://github.com/arun-codex/Cybersecurity-Journey">View repository →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🌦️ Weather Dashboard</h3>
@@ -106,12 +106,12 @@ motto      : "Build. Break. Secure. Repeat."</code></pre>
       <h3>🌐 Personal Portfolio</h3>
       <p>A central place to present projects, skills, and contact information as I grow my development and cybersecurity portfolio.</p>
       <p><strong>Stack:</strong> Next.js · TypeScript</p>
-      <a href="https://arunx.xyz">Live portfolio</a> · <a href="https://github.com/arun-codex/portfolio">Source code →</a>
+      <a href="https://www.arunx.xyz">Live portfolio</a> · <a href="https://github.com/arun-codex/portfolio">Source code →</a>
     </td>
   </tr>
 </table>
 
-<p align="center"><em>Featured work reflects projects and skills I'm actively building. I'll add more as they become ready to share.</em></p>
+<p align="center"><em>Also building <a href="https://github.com/arun-codex/CyberTube"><strong>CyberTube</strong></a> with guided courses, practical labs, a searchable study library and progress tracking.</em></p>
 
 ---
 
@@ -137,15 +137,8 @@ motto      : "Build. Break. Secure. Repeat."</code></pre>
 ## 📈 Contribution Activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/arun-codex/arun-codex/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arun-codex/arun-codex/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/arun-codex/arun-codex/output/github-contribution-grid-snake-dark.svg" alt="contribution snake"/>
-  </picture>
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/8b5cf6/arun-codex" alt="Arun's GitHub contribution graph" width="100%"/>
+  <a href="https://raw.githubusercontent.com/arun-codex/arun-codex/refs/heads/output/github-contribution-grid-snake.svg#gh-light-mode-only"><img src="https://raw.githubusercontent.com/arun-codex/arun-codex/refs/heads/output/github-contribution-grid-snake.svg#gh-light-mode-only" width="100%" alt="Arun's animated contribution snake (light mode)"></a>
+  <a href="https://raw.githubusercontent.com/arun-codex/arun-codex/refs/heads/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/arun-codex/arun-codex/refs/heads/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" width="100%" alt="Arun's animated contribution snake (dark mode)"></a>
 </p>
 
 ---
@@ -159,13 +152,13 @@ motto      : "Build. Break. Secure. Repeat."</code></pre>
   <a href="https://www.linkedin.com/in/arun-codex/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://x.com/itz_arun_1806/">
+  <a href="https://x.com/arunx_xyz/">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </a>
   <a href="https://www.instagram.com/arunx.xyz/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @arunx.xyz"/>
   </a>
-  <a href="https://arunx.xyz/">
+  <a href="https://www.arunx.xyz/">
     <img src="https://img.shields.io/badge/Portfolio-arunx.xyz-8b5cf6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://github.com/arun-codex">
@@ -175,7 +168,7 @@ motto      : "Build. Break. Secure. Repeat."</code></pre>
 
 <p align="center">
   <i>💬 Open to conversations about cybersecurity, Linux, networking, web development & AI</i><br>
-  <i>🎯 Seeking cybersecurity / IT internship opportunities and meaningful technical projects</i>
+  <i>🎯 Seeking SOC analyst and cybersecurity internships</i>
 </p>
 
 ---
