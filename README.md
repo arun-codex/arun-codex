@@ -137,6 +137,10 @@ motto      : "Build. Break. Secure. Repeat."</code></pre>
 ## 📈 Contribution Activity
 
 <p align="center">
+  <img src="https://streak-stats.demolab.com/?user=arun-codex&amp;hide_total_contributions=true&amp;hide_current_streak=true&amp;card_width=320&amp;card_height=180&amp;background=0B0713&amp;border=8B5CF6&amp;sideNums=C4B5FD&amp;sideLabels=EDE9FE&amp;dates=A78BFA&amp;disable_animations=true" alt="Longest GitHub contribution streak" width="320"/>
+</p>
+
+<p align="center">
   <a href="https://raw.githubusercontent.com/arun-codex/arun-codex/refs/heads/output/github-contribution-grid-snake.svg#gh-light-mode-only"><img src="https://raw.githubusercontent.com/arun-codex/arun-codex/refs/heads/output/github-contribution-grid-snake.svg#gh-light-mode-only" width="100%" alt="Arun's animated contribution snake (light mode)"></a>
   <a href="https://raw.githubusercontent.com/arun-codex/arun-codex/refs/heads/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/arun-codex/arun-codex/refs/heads/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" width="100%" alt="Arun's animated contribution snake (dark mode)"></a>
 </p>
